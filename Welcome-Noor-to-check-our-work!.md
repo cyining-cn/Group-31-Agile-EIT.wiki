@@ -22,6 +22,71 @@ Here are links to our group works:
 
 ## Stakeholder Register
 [Stakeholder Register](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/b.%20Stakeholder%20Register.html)
+`<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome file</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h1 id="stakeholder-register-zyu">Stakeholder Register ZYU</h1>
+<p>This is a complete stakeholder register for your project. This template has been designed by group 31.</p>
+
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Stakeholder Name</th>
+<th>Influence</th>
+<th>Requirement</th>
+<th>Communication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Owner</td>
+<td>Hayley Hu</td>
+<td>H</td>
+<td>The project shall have 5% profit in the first year. The project shall keep all kinds of risks to the minimum.</td>
+<td>Yearly via Email</td>
+</tr>
+<tr>
+<td>Shareholder</td>
+<td>Nono Wen</td>
+<td>H</td>
+<td>After the website is released, it shall take at least 30% of the fresh food e-commerce market in the first year.</td>
+<td>Monthly via WeChat, and yearly via email</td>
+</tr>
+<tr>
+<td>Supplier</td>
+<td>Lilian Xie</td>
+<td>L</td>
+<td>The website shall show the products clearly. It may use various advertising strategies. The customers should feel safe about the quality of the products.</td>
+<td>Weekly via WeChat</td>
+</tr>
+<tr>
+<td>Developer</td>
+<td>Jenny Chen</td>
+<td>L</td>
+<td>Security certificates</td>
+<td>Daily via WeChat</td>
+</tr>
+<tr>
+<td>Customer</td>
+<td>Yesyes Mau</td>
+<td>L</td>
+<td>The products shall be fresh and safe. The price should be affordable.</td>
+<td>Weekly via email</td>
+</tr>
+</tbody>
+</table></div>
+</body>
+
+</html>`
 
 ## Personas
 [Three Personas](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/c.%20Persona.html)
