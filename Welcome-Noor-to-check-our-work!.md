@@ -3,16 +3,16 @@ Welcome to the Group 31 wiki!
 We are a group of students from Network and New Media Class #2001. 
 
 # Personal Repositories: 
-Ke (Coco) Hu
-Lijing (Lilian) Xie
-[Yining (Jenny) Chen](https://github.com/a2littleprince/Yining-Agile-EIT.git)
-Siyu (Nono) Wen
+* Ke (Coco) Hu
+* [Lijing (Lilian) Xie](https://github.com/Brave771/Xielijing.git)
+* [Yining (Jenny) Chen](https://github.com/a2littleprince/Yining-Agile-EIT.git)
+* Siyu (Nono) Wen
 
 # Group Project
 The focus of our project was completing all the tasks together, civilly. It is harder than we imagined. 
 Here are links to our group works:
 
-## Meeting Reports:
+## Meeting Reports
 * [Iteration 1.1](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/a.%20Group%20Meeting%20Report%201.1.html)
 * [Iteration 1.2](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/a.%20Group%20Meeting%20Report%201.2.html)
 * [Iteration 2 (.docx)](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/a.%20Group%20Meeting%20Report%202.docx)
