@@ -6,7 +6,7 @@ We are a group of students from Network and New Media Class #2001.
 
 * [Siyu (Nono) Wen](https://github.com/Nonono64/Nono.git)
 * [Lijing (Lilian) Xie](https://github.com/Brave771/Xielijing.git)
-* Ke (Coco) Hu
+* [Ke (Coco) Hu](https://github.com/hucocoke/teamwork-.git)
 * [Yining (Jenny) Chen](https://github.com/a2littleprince/Yining-Agile-EIT.git)
 
 # Group Project
