@@ -1,5 +1,15 @@
 Welcome to the Group 31 wiki!
 
+We are a group of students from Network and New Media Class #2001. 
+
+# Personal Repositories: 
+Ke (Coco) Hu
+Lijing (Lilian) Xie
+[Yining (Jenny) Chen](https://github.com/a2littleprince/Yining-Agile-EIT.git)
+Siyu (Nono) Wen
+
+# Group Project
+The focus of our project was completing all the tasks together, civilly. It is harder than we imagined. 
 Here are links to our group works:
 
 ## Meeting Reports:
