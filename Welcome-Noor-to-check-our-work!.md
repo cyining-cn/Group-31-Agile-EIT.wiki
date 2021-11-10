@@ -21,10 +21,10 @@ Here are links to our group works:
 [Github Boards](https://github.com/a2littleprince/Group-31-Agile-EIT/projects/1)
 
 ## Resource Requirement List
-[Resource Requirement List](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/f.%20resource_requirement_list.docx)
+[Resource Requirement List (.docx)](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/f.%20resource_requirement_list.docx)
 
 ## Risk Register
-[Risk Register](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/g.%20risk_register.docx)
+[Risk Register (.docx)](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/g.%20risk_register.docx)
 
-# User Acceptance Test Results
+## User Acceptance Test Results
 [User Acceptance Test Results](https://github.com/a2littleprince/Group-31-Agile-EIT/blob/main/_group-work-files/h.%20User%20Acceptance%20Test%20Results.html)
