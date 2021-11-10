@@ -9,7 +9,8 @@ We are a group of students from Network and New Media Class #2001.
 * Siyu (Nono) Wen
 
 # Group Project
-The focus of our project was completing all the tasks together, civilly. It is harder than we imagined. 
+The focus of our project was completing all the tasks together.
+
 Here are links to our group works:
 
 ## Meeting Reports
